@@ -264,3 +264,5 @@
   1. **Locale Emulator** - ([Repo](https://github.com/xupefei/Locale-Emulator)) 用它来打开外语乱码游戏和软件
 
   1. **libreoffice全家桶** - ([Repo](https://github.com/LibreOffice), [Home](https://zh-cn.libreoffice.org/)) ms office开源平替，支持编辑pdf
+
+  1. **SiteWatcher** - ([Repo](https://github.com/NikKurkov/sitewatcher), [Demo](https://monitoring.kurkov.dev/demo)) 自托管网站监控，记录可用性和响应时间，检查 TLS 证书及域名到期时间，支持公开状态页面。
